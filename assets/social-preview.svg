@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="0DTE Options, Dealer Gamma Exposure (GEX) &amp; Pin Risk">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101B"/>
+      <stop offset="55%" stop-color="#080C14"/>
+      <stop offset="100%" stop-color="#05080F"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect x="34" y="34" width="1212" height="572" rx="14" fill="none" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="34" y="34" width="10" height="572" rx="4" fill="#FF6B00"/>
+
+  <text x="84" y="102" fill="#FF6B00" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2.4">TRACK 01 · QUANTITATIVE FINANCE &amp; DERIVATIVES</text>
+  <text x="1196" y="102" text-anchor="end" fill="#CBD5E1" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="600">RS MONOGRAPHS</text>
+  <line x1="84" y1="126" x2="1196" y2="126" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="1"/>
+
+  <text x="84" y="210" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.8">0DTE Options, Dealer Gamma</text>
+  <text x="84" y="272" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.8">Exposure (GEX) &amp; Pin Risk</text>
+  <text x="84" y="352" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="400">First-principles mechanics of zero-day-to-expiration options, net</text>
+  <text x="84" y="386" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="400">dealer gamma regimes, charm/vanna hedging flows, and intraday</text>
+  <rect x="84" y="492" width="212" height="40" rx="6" fill="#111827" stroke="#FF6B00" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="102" y="518" fill="#E2E8F0" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="600">8 Python Scripts</text>
+  <rect x="310" y="492" width="168" height="40" rx="6" fill="#111827" stroke="#FF6B00" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="328" y="518" fill="#E2E8F0" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="600">8 Colab Labs</text>
+  <rect x="492" y="492" width="179" height="40" rx="6" fill="#111827" stroke="#FF6B00" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="510" y="518" fill="#E2E8F0" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="600">202p Free PDF</text>
+  <rect x="685" y="492" width="157" height="40" rx="6" fill="#111827" stroke="#FF6B00" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="703" y="518" fill="#E2E8F0" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="600">CI Verified</text>
+
+  <line x1="84" y1="556" x2="1196" y2="556" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="84" y="586" fill="#94A3B8" font-family="JetBrains Mono, Consolas, monospace" font-size="16">github.com/rs-monographs/0dte-options-gex-python</text>
+  <text x="1196" y="586" text-anchor="end" fill="#FF6B00" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="700">rsmonographs.com/tracks/0dte-options-dealer-gamma</text>
+</svg>

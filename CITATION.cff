@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these verified Python labs or derivations in research, teaching, or desk tooling, please cite this repository."
+type: software
+title: "0DTE Options, Dealer Gamma Exposure (GEX) & Pin Risk — Verified Python Companion Laboratories"
+authors:
+  - name: "RS Monographs Editorial Desk"
+    website: "https://rsmonographs.com"
+repository-code: "https://github.com/rs-monographs/0dte-options-gex-python"
+url: "https://rsmonographs.com"
+abstract: "Verified Python models & Colab labs for 0DTE SPX/SPY options, Dealer Gamma Exposure (GEX), zero-gamma flip, charm pin risk, and vanna flows."
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - "0dte"
+  - "options-pricing"
+  - "gamma-exposure"
+  - "gex"
+  - "quantitative-finance"
+  - "black-scholes"
+  - "volatility"
+  - "derivatives"
+  - "python"
+  - "scipy"
+  - "jupyter-notebook"
+  - "algorithmic-trading"
